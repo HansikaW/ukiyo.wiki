@@ -47,3 +47,4 @@ $ docker run -p 8080:8080 \
 
 * [Docker Documentation](https://docs.docker.com/)
 * [Docker Swam](https://docs.docker.com/engine/swarm/)
+* [Go DockerClient](https://github.com/fsouza/go-dockerclient)
