@@ -16,7 +16,7 @@ ukiyo itself runs as a Docker container or else runs as a separate background pr
 * Container manager
 * Scheduler
 
-## specific features
+## Specific features
 * The ukiyo push manager act as a webhook listener and only identifies the latest tag according to the time that the image is pushed and not consider the versioning of the docker tag.  For instance, the latest tag of an image “x” is v 4.0 but if a docker user pushed an image with a v 2.0 tag, ukiyo identifies v 2.0 as the latest tag without considering versioning.
 
 * The scheduler can set the container deployment time and change the deployment time.
