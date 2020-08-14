@@ -45,5 +45,5 @@ $ docker run -p 8080:8080 \
 
 ## References
 
-* [Docker Documentation]()
-* [Docker Swam]()
+* [Docker Documentation](https://docs.docker.com/)
+* [Docker Swam](https://docs.docker.com/engine/swarm/)
