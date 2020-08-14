@@ -9,7 +9,7 @@ Push events will be received from ukiyo via the docker registry webhooks. Docker
 ukiyo itself runs as a Docker container or else runs as a separate background process a daemon.
 
 ## Architecture
-
+![ukiyo architecture diagram](images/Ukiyo.png)
 
 ## Components
 * Push manager (webhooks configuration)
