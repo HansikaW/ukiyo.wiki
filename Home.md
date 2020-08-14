@@ -29,10 +29,21 @@ Two modes of execution
 * As a container running alongside other containers (Should mount docker.sock to run docker commands inside the ukiyo docker container)
 * As a standalone executable
 
+## Run ukiyo agent
+
+```sh
+$ docker run -p 8080:8080 \
+     -- name ukiyo \
+     -v /var/run/docker.sock:/var/run/docker.sock \
+     -v /home/reinventor/dbs:/dbs \
+     agentukiyo/ukiyo:01
+```
+
 ## Documentation
+
 [ukiyo documentation]()
 
 ## References
 
-
- 
+* [Docker Documentation]()
+* [Docker Swam]()
