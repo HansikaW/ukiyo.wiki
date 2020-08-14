@@ -1,0 +1,38 @@
+# Welcome to the ukiyo wiki!
+
+## Introduction
+
+ukiyo is a push based container update tool that acts as a watcher for docker containers. It will run alongside with the other running containers and will be responsible for automatic updates. Updates will be based on push based model compared to existing solutions such as [watchtower](https://github.com/containrrr/watchtower) and [ouroboros](https://github.com/pyouroboros/ouroboros).
+
+Push events will be received from ukiyo via the docker registry webhooks. Docker registries provide webhooks to subscribe and listen to image changes. Locally running images will change only after such an event is received by ukiyo. 
+
+ukiyo itself runs as a Docker container or else runs as a separate background process a daemon.
+
+## Architecture
+
+
+## Components
+* Push manager (webhooks configuration)
+* Container manager
+* Scheduler
+
+## specific features
+* The ukiyo push manager act as a webhook listener and only identifies the latest tag according to the time that the image is pushed and not consider the versioning of the docker tag.  For instance, the latest tag of an image “x” is v 4.0 but if a docker user pushed an image with a v 2.0 tag, ukiyo identifies v 2.0 as the latest tag without considering versioning.
+
+* The scheduler can set the container deployment time and change the deployment time.
+
+* History
+
+## Execution modes
+Two modes of execution
+
+* As a container running alongside other containers (Should mount docker.sock to run docker commands inside the ukiyo docker container)
+* As a standalone executable
+
+## Documentation
+[ukiyo documentation]()
+
+## References
+
+
+ 
