@@ -9,7 +9,7 @@ Push events will be received from ukiyo via the docker registry webhooks. Docker
 ukiyo itself runs as a Docker container or else runs as a separate background process a daemon.
 
 ## Architecture
-![ukiyo architecture diagram](images/Ukiyo.png)
+![ukiyo architecture diagram](images/diagram.PNG)
 
 ## Components
 * Push manager (webhooks configuration)
@@ -18,10 +18,6 @@ ukiyo itself runs as a Docker container or else runs as a separate background pr
 
 ## Specific features
 * The ukiyo push manager act as a webhook listener and only identifies the latest tag according to the time that the image is pushed and not consider the versioning of the docker tag.  For instance, the latest tag of an image “x” is v 4.0 but if a docker user pushed an image with a v 2.0 tag, ukiyo identifies v 2.0 as the latest tag without considering versioning.
-
-* The scheduler can set the container deployment time and change the deployment time.
-
-* History
 
 ## Execution modes
 Two modes of execution
@@ -32,7 +28,8 @@ Two modes of execution
 ## Run ukiyo agent
 
 ```sh
-$ docker run -p 8080:8080 \
+$ docker run -d \
+     -p 8080:8080 \
      -- name ukiyo \
      -v /var/run/docker.sock:/var/run/docker.sock \
      -v /home/reinventor/dbs:/dbs \
@@ -50,3 +47,4 @@ $ docker run -p 8080:8080 \
 
 * [Docker Documentation](https://docs.docker.com/)
 * [Docker Swam](https://docs.docker.com/engine/swarm/)
+* [Go DockerClient](https://github.com/fsouza/go-dockerclient)
