@@ -40,8 +40,7 @@ $ docker run -d \
 
 [ukiyo documentation]()
 
-## Demo video
-![ukiyo video](images/ukiyo-demo.mp4)
+[ukiyo Demo video](https://drive.google.com/file/d/1AsjIcbLw9I8kf_h2IHG2exAr12GpW5Gs/view?usp=sharing)
 
 ## References
 
