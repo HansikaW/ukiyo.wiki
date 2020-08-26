@@ -2,7 +2,7 @@
 
 ## Introduction
 
-ukiyo is a push based container update tool that acts as a watcher for docker containers. It will run alongside with the other running containers and will be responsible for automatic updates. Updates will be based on push based model compared to existing solutions such as [watchtower](https://github.com/containrrr/watchtower) and [ouroboros](https://github.com/pyouroboros/ouroboros).
+ukiyo is a push based container update tool that acts as a watcher for docker containers. IIt will run alongside with the other running containers and will be responsible for automatic updates and schedule container deployment time. Updates will be based on push based model compared to existing solutions such as [watchtower](https://github.com/containrrr/watchtower) and [ouroboros](https://github.com/pyouroboros/ouroboros).
 
 Push events will be received from ukiyo via the docker registry webhooks. Docker registries provide webhooks to subscribe and listen to image changes. Locally running images will change only after such an event is received by ukiyo. 
 
@@ -40,7 +40,7 @@ $ docker run -d \
 
 * [ukiyo documentation]()
 
-* [ukiyo Demo video](https://drive.google.com/file/d/1AsjIcbLw9I8kf_h2IHG2exAr12GpW5Gs/view?usp=sharing)
+* [ukiyo Demo video](https://drive.google.com/file/d/1AsjIcbLw9I8kf_h2IHG2exAr12GpW5Gs/view?usp=drivesdk)
 
 ## References
 
