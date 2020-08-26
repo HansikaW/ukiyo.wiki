@@ -76,3 +76,19 @@ curl -X DELETE  \
 -H "Accept: Application/json" \
 -H "Content-Type: application/json" http://{serverIP}:8080/remove-repository-scheduled-time/{repositoryname}
 ```
+### View Scheduled history
+
+Ukiyo can display the scheduled status and history of last 10 events. 
+
+**Ukiyo Caching Table**
+
+Ukiyo support for the display own cache data to the user. User can get the scheduled details on events and table will be updated in every 30sec and recongnize new scheduled events.
+![ukiyo cache table](images/cache.png)
+
+**Ukiyo History**
+
+Ukiyo provide the history view option and it’s include last 10 events. The table will be clear 4min after the last event.
+![ukiyo history table](images/History.png)
+
+
+
