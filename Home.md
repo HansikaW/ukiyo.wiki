@@ -35,9 +35,11 @@ $ docker run -d \
      -v /home/reinventor/dbs:/dbs \
      agentukiyo/ukiyo:01
 ```
-[_ukiyo demo video_](https://drive.google.com/file/d/1AsjIcbLw9I8kf_h2IHG2exAr12GpW5Gs/view?usp=drivesdk)
+## ukiyo preview
 
 [_ukiyo container_](https://hub.docker.com/r/agentukiyo/ukiyo) 
+
+[_ukiyo demo video_](https://drive.google.com/file/d/1AsjIcbLw9I8kf_h2IHG2exAr12GpW5Gs/view?usp=drivesdk)
 
 ## References
 
