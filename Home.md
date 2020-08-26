@@ -19,6 +19,10 @@ ukiyo itself runs as a Docker container or else runs as a separate background pr
 ## Specific features
 * The ukiyo push manager act as a webhook listener and only identifies the latest tag according to the time that the image is pushed and not consider the versioning of the docker tag.  For instance, the latest tag of an image “x” is v 4.0 but if a docker user pushed an image with a v 2.0 tag, ukiyo identifies v 2.0 as the latest tag without considering versioning.
 
+* ukiyo support to expose multiple external ports and maintain a log file thus users can view the cache data using CLI command. Not only that, but the user can view the status of the scheduled events in a table view.
+
+* ukiyo will automatically complete the deployment on the fly or the scheduled time, but deployment should be scheduled at least before 5min[IST zone].
+
 ## Execution modes
 Two modes of execution
 
