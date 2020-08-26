@@ -33,7 +33,7 @@ $ docker run -d \
      -- name ukiyo \
      -v /var/run/docker.sock:/var/run/docker.sock \
      -v /home/reinventor/dbs:/dbs \
-     agentukiyo/ukiyo:01
+     agentukiyo/ukiyo
 ```
 ## ukiyo preview
 
