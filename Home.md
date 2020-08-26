@@ -21,7 +21,7 @@ ukiyo itself runs as a Docker container or else runs as a separate background pr
 
 * ukiyo support to expose multiple external ports and maintain a log file thus users can view the cache data using CLI command. Not only that, but the user can view the status of the scheduled events in a table view.
 
-* ukiyo will automatically complete the deployment on the fly or the scheduled time, but deployment should be scheduled at least before 5min[IST zone].
+* ukiyo will automatically complete the deployment on the fly or the scheduled time, but deployment should be scheduled at least before 5min [IST zone].
 
 ## Execution modes
 Two modes of execution
