@@ -40,7 +40,7 @@ $ docker run -d \
 
 * [ukiyo documentation]()
 
-* [ukiyo Demo video](https://drive.google.com/file/d/1AsjIcbLw9I8kf_h2IHG2exAr12GpW5Gs/view?usp=drivesdk)
+* [ukiyo demo video](https://drive.google.com/file/d/1AsjIcbLw9I8kf_h2IHG2exAr12GpW5Gs/view?usp=drivesdk)
 
 ## References
 
