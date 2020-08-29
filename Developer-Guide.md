@@ -14,7 +14,7 @@ Before working on a pull request please let us know by creating or commenting on
 * Run locally before raising PR, this checks for standard Go code styles.
 
 ## Dev Setup Guide
-* Install Go. Version 1.13.5+ and Docker.
+* Install Go. Version 1.13+ and Docker.
 * To install project dependencies, Setup docker
 ```sh
 $ go mod init ukiyo
